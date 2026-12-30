@@ -1,0 +1,86 @@
+.events-hero {
+  padding: 165px 0 90px;
+  background:
+    radial-gradient(circle at 80% 20%, rgba(213,154,87,.18), transparent 28%),
+    linear-gradient(135deg, #182023, #090c0d);
+}
+.events-hero h1 {
+  max-width: 900px;
+  font-size: clamp(3.4rem, 7vw, 6.4rem);
+  line-height: .95;
+}
+.events-hero h1 span { color: var(--copper); }
+.events-hero .hero-copy { max-width: 720px; }
+.events-location {
+  display: inline-block;
+  margin: 1.1rem 0 0;
+  padding: .7rem 1rem;
+  border: 1px solid rgba(255,255,255,.16);
+  border-radius: 999px;
+  color: rgba(255,255,255,.78);
+  font-size: .88rem;
+}
+.events-calendar-section { background: #101417; }
+.events-calendar-legend {
+  max-width: 790px;
+  margin: 0.85rem 0 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+.events-calendar-panel {
+  margin-top: 1.35rem;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+.luma-calendar-frame {
+  display: block;
+  width: 100%;
+  min-height: 720px;
+  border: 0;
+  background: #101417;
+}
+.luma-fallback {
+  margin: 1.1rem 0 0;
+}
+.events-members-callout {
+  margin-top: 1.5rem;
+  padding: 1.15rem 1.25rem;
+  border: 1px solid rgba(213,154,87,.42);
+  border-left: 3px solid var(--copper);
+  border-radius: 4px;
+  background: linear-gradient(120deg, rgba(213,154,87,.12), transparent 55%), rgba(255,255,255,.03);
+}
+.events-members-callout p {
+  margin: 0;
+  color: var(--paper);
+  font-size: 1.02rem;
+}
+.events-members-callout p + p {
+  margin-top: .45rem;
+  color: var(--muted);
+}
+.events-members-callout a {
+  color: var(--copper);
+  font-weight: 800;
+}
+.events-how { background: var(--charcoal); }
+.events-stop-by { background: #101417; }
+.events-find-us { background: var(--charcoal); }
+.events-shop-address {
+  margin: 0;
+  color: var(--paper);
+  font-size: 1.15rem;
+}
+.events-shop-map { margin: 0.75rem 0 0; }
+.events-shop-map a { color: var(--copper); font-weight: 800; }
+.events-contact { background: #121719; }
+.events-contact .hero-actions { margin-top: 8px; }
+
+@media (max-width: 760px) {
+  .events-hero { padding: 130px 0 72px; }
+  .events-hero h1 { font-size: 3.4rem; }
+  .luma-calendar-frame { min-height: 640px; }
+  .events-location { border-radius: 4px; line-height: 1.45; }
+}

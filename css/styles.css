@@ -117,10 +117,11 @@ button, input, select, textarea { font: inherit; }
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 16px;
   color: var(--muted);
-  font-size: .93rem;
+  font-size: .86rem;
 }
+.nav-links a { white-space: nowrap; }
 .menu-toggle {
   display: none;
   border: 0;
@@ -483,11 +484,7 @@ footer {
 footer strong { color: var(--paper); }
 .domain { color: var(--copper); font-weight: 800; }
 
-@media (max-width: 940px) {
-  .statement-grid, .supporter-box, .signup-grid, .standard-membership-heading { grid-template-columns: 1fr; }
-  .standard-membership-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .cards { grid-template-columns: 1fr 1fr; }
-  .roadmap { grid-template-columns: 1fr 1fr; }
+@media (max-width: 1240px) {
   .nav-links {
     position: absolute;
     top: 76px;
@@ -503,6 +500,12 @@ footer strong { color: var(--paper); }
   }
   .nav-links.open { display: flex; }
   .menu-toggle { display: block; }
+}
+@media (max-width: 940px) {
+  .statement-grid, .supporter-box, .signup-grid, .standard-membership-heading { grid-template-columns: 1fr; }
+  .standard-membership-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cards { grid-template-columns: 1fr 1fr; }
+  .roadmap { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 650px) {
   .section { padding: 76px 0; }
@@ -660,7 +663,7 @@ footer strong { color: var(--paper); }
 .interest-checks legend { padding:0 8px; color:var(--muted); font-size:.84rem; font-weight:750; }
 .interest-checks label { display:flex; align-items:center; gap:9px; margin:0; color:var(--paper); font-weight:600; }
 .interest-checks input { width:auto; }
-@media (max-width: 1050px) { .header-inner { gap:14px; } .nav-links { gap:15px; font-size:.86rem; } }
+@media (max-width: 1360px) { .header-inner { gap:14px; } .nav-links { gap:12px; font-size:.82rem; } }
 @media (max-width: 940px) { .carplay-hero-grid { grid-template-columns:1fr; } .hero-install-photo { max-width:650px; aspect-ratio:16/10; } .gallery-grid figure,.gallery-grid .gallery-feature { grid-column:span 6; } }
 @media (max-width: 760px) { .launch-service-grid, .pricing-grid { grid-template-columns:1fr; } }
 @media (max-width: 650px) { .before-after-grid,.wide-install-grid,.interest-checks { grid-template-columns:1fr; } .install-card img,.wide-install-grid .install-card img { height:auto; max-height:520px; } .gallery-grid figure,.gallery-grid .gallery-feature { grid-column:1/-1; } .gallery-grid img,.gallery-grid .gallery-feature img { height:auto; } }
