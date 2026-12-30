@@ -39,6 +39,15 @@
   margin: 1.1rem 0 0;
 }
 .events-how { background: var(--charcoal); }
+.events-stop-by { background: #101417; }
+.events-find-us { background: var(--charcoal); }
+.events-shop-address {
+  margin: 0;
+  color: var(--paper);
+  font-size: 1.15rem;
+}
+.events-shop-map { margin: 0.75rem 0 0; }
+.events-shop-map a { color: var(--copper); font-weight: 800; }
 .events-members {
   background: linear-gradient(120deg, rgba(213,154,87,.12), transparent 42%), #0b0e10;
 }
