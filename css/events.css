@@ -38,6 +38,27 @@
 .luma-fallback {
   margin: 1.1rem 0 0;
 }
+.events-members-callout {
+  margin-top: 1.5rem;
+  padding: 1.15rem 1.25rem;
+  border: 1px solid rgba(213,154,87,.42);
+  border-left: 3px solid var(--copper);
+  border-radius: 4px;
+  background: linear-gradient(120deg, rgba(213,154,87,.12), transparent 55%), rgba(255,255,255,.03);
+}
+.events-members-callout p {
+  margin: 0;
+  color: var(--paper);
+  font-size: 1.02rem;
+}
+.events-members-callout p + p {
+  margin-top: .45rem;
+  color: var(--muted);
+}
+.events-members-callout a {
+  color: var(--copper);
+  font-weight: 800;
+}
 .events-how { background: var(--charcoal); }
 .events-stop-by { background: #101417; }
 .events-find-us { background: var(--charcoal); }
@@ -48,16 +69,6 @@
 }
 .events-shop-map { margin: 0.75rem 0 0; }
 .events-shop-map a { color: var(--copper); font-weight: 800; }
-.events-members {
-  background: linear-gradient(120deg, rgba(213,154,87,.12), transparent 42%), #0b0e10;
-}
-.events-members-note {
-  max-width: 760px;
-  margin: 0;
-  color: var(--muted);
-  font-size: 1.08rem;
-}
-.events-members-note a { color: var(--copper); font-weight: 800; }
 .events-contact { background: #121719; }
 .events-contact .hero-actions { margin-top: 8px; }
 
