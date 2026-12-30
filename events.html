@@ -75,24 +75,18 @@ src="https://www.facebook.com/tr?id=1576387917274548&ev=PageView&noscript=1"
       <h2 class="section-title" id="events-calendar-title">See what's coming up.</h2>
       <p class="copy">Request a spot from the calendar. If you are approved, we will email the address and the rest of the details.</p>
       <div class="events-calendar-panel">
-        <!-- LUMA_CALENDAR_ID placeholder: replace LUMA_CALENDAR_ID below with the Luma calendar ID. Leave the token until the calendar is ready. -->
-        <div id="luma-calendar" data-luma-calendar-id="LUMA_CALENDAR_ID">
-          <div class="events-coming-soon" data-luma-coming-soon>
-            <h3>Events coming soon</h3>
-            <p>The lounge calendar is being set up. Check back shortly, or contact us if you have a question.</p>
-          </div>
-          <iframe
-            class="luma-calendar-frame"
-            title="The Depot Motorworks lounge events calendar"
-            hidden
-            loading="lazy"
-            allowfullscreen
-            referrerpolicy="no-referrer-when-downgrade"
-          ></iframe>
-        </div>
+        <!-- LUMA_CALENDAR_ID: cal-0GMbbDKhK2CAlRk -->
+        <iframe
+          class="luma-calendar-frame"
+          src="https://luma.com/embed/calendar/cal-0GMbbDKhK2CAlRk/events"
+          title="The Depot Motorworks lounge events calendar"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
       </div>
-      <p class="luma-fallback" data-luma-fallback hidden>
-        <a class="text-link" href="https://luma.com/" target="_blank" rel="noopener noreferrer">See all events on Luma</a>
+      <p class="luma-fallback">
+        <a class="text-link" href="https://luma.com/depotmotorworks" target="_blank" rel="noopener noreferrer">See all events on Luma</a>
       </p>
     </div>
   </section>
@@ -152,25 +146,6 @@ src="https://www.facebook.com/tr?id=1576387917274548&ev=PageView&noscript=1"
   </div>
 </footer>
 <script src="js/main.js"></script>
-<script>
-(function () {
-  var root = document.getElementById("luma-calendar");
-  if (!root) return;
-  var calendarId = (root.getAttribute("data-luma-calendar-id") || "").trim();
-  if (!calendarId || calendarId === "LUMA_CALENDAR_ID") return;
-
-  var iframe = root.querySelector(".luma-calendar-frame");
-  var comingSoon = root.querySelector("[data-luma-coming-soon]");
-  var fallback = document.querySelector("[data-luma-fallback]");
-  iframe.src = "https://luma.com/embed/calendar/" + encodeURIComponent(calendarId) + "/events";
-  iframe.hidden = false;
-  if (comingSoon) comingSoon.hidden = true;
-  if (fallback) {
-    fallback.hidden = false;
-    fallback.querySelector("a").href = "https://luma.com/calendar/" + encodeURIComponent(calendarId);
-  }
-})();
-</script>
 <script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/247131305.js"></script>
 </body>
 </html>
