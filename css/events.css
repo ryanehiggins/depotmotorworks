@@ -21,8 +21,14 @@
   font-size: .88rem;
 }
 .events-calendar-section { background: #101417; }
+.events-calendar-legend {
+  max-width: 790px;
+  margin: 0.85rem 0 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
 .events-calendar-panel {
-  margin-top: 2rem;
+  margin-top: 1.35rem;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: var(--radius);
